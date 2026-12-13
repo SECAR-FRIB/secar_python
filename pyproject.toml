@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secar-pipeline"
+version = "0.1.0"
+description = "ROOT-free SECAR DDAS analysis pipeline"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "h5py>=3.8"]
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.7"]
+export = ["uproot>=5"]
+validation = ["uproot>=5", "awkward>=2"]
+
+[project.scripts]
+secar-pipeline = "secar_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["secar_pipeline*"]
+
+[tool.setuptools.package-data]
+secar_pipeline = ["config/*.json", "config/*.txt"]

@@ -1,0 +1,40 @@
+test_config_validation_and_cli_full_pipeline (test_pipeline.PipelineTests.test_config_validation_and_cli_full_pipeline) ... decode: {"built_events": 1, "hits": 1, "trace_samples": 40, "optional_words": 0, "ring_types": {"30": 1}, "reference_fields_traces_md5": "722eda54655de16231c713627f5ceece", "reference_times_md5": "fd2f8b9c0ae7971c6140b133ef9ddc1b", "seconds": 0.01393304200610146}
+build: 1/1 hits
+build: {"events": 1, "detector_hits": {"LS": 1, "SiF": 0, "SiB": 0, "IC": 0, "SiMon1": 0, "SiMon2": 0, "SiMon3": 0}, "max_multiplicities": {"LS": 1, "SiF": 0, "SiB": 0, "IC": 0, "SiMon1": 0, "SiMon2": 0, "SiMon3": 0}, "diagnostics": {}, "event_multiplicities_md5": "78d58a032761f1b9767ce9a961560a55", "final_window_written": true, "final_window_hits": {"LS": 1, "SiF": 0, "SiB": 0, "IC": 0, "SiMon1": 0, "SiMon2": 0, "SiMon3": 0}, "seconds": 0.03285812499234453}
+histogram: 1/1 events
+histogram: {"events": 1, "histograms": 97, "seconds": 0.04144208400975913}
+ERROR: /var/folders/kz/hr_10bj5309dnyf492bhk02c0000gn/T/tmp2ucca_31/output/run0123.raw.h5 exists; use a fresh output directory or --overwrite
+ok
+test_decode_fields_and_strict_boundaries (test_pipeline.PipelineTests.test_decode_fields_and_strict_boundaries) ... ok
+test_flow_bins_polygon_and_truncated_eof (test_pipeline.PipelineTests.test_flow_bins_polygon_and_truncated_eof) ... ok
+test_hdf5_roundtrip_chunks_and_profiles (test_pipeline.PipelineTests.test_hdf5_roundtrip_chunks_and_profiles) ... decode: {"built_events": 3, "hits": 3, "trace_samples": 120, "optional_words": 0, "ring_types": {"30": 3}, "reference_fields_traces_md5": "23d2ac5284d5afc5a6b3dcc24091866b", "reference_times_md5": "cfae594d2730f0f337ba1be2890f306c", "seconds": 0.00564275000942871}
+build: 3/3 hits
+build: {"events": 1, "detector_hits": {"LS": 2, "SiF": 0, "SiB": 0, "IC": 0, "SiMon1": 0, "SiMon2": 0, "SiMon3": 0}, "max_multiplicities": {"LS": 2, "SiF": 0, "SiB": 0, "IC": 0, "SiMon1": 0, "SiMon2": 0, "SiMon3": 0}, "diagnostics": {}, "event_multiplicities_md5": "23383e87495494bcf81702328e723090", "final_window_written": false, "final_window_hits": {"LS": 1, "SiF": 0, "SiB": 0, "IC": 0, "SiMon1": 0, "SiMon2": 0, "SiMon3": 0}, "seconds": 0.00287070800550282}
+histogram: 1/1 events
+histogram: {"events": 1, "histograms": 97, "seconds": 0.02289025002392009}
+build: 3/3 hits
+build: {"events": 2, "detector_hits": {"LS": 3, "SiF": 0, "SiB": 0, "IC": 0, "SiMon1": 0, "SiMon2": 0, "SiMon3": 0}, "max_multiplicities": {"LS": 2, "SiF": 0, "SiB": 0, "IC": 0, "SiMon1": 0, "SiMon2": 0, "SiMon3": 0}, "diagnostics": {}, "event_multiplicities_md5": "1fddce364afbea50886e85d00ad9a8c5", "final_window_written": true, "final_window_hits": {"LS": 1, "SiF": 0, "SiB": 0, "IC": 0, "SiMon1": 0, "SiMon2": 0, "SiMon3": 0}, "seconds": 0.002973457972984761}
+histogram: 1/2 events
+histogram: {"events": 2, "histograms": 97, "seconds": 0.023746290942654014}
+ok
+test_invalid_trace_flagged_and_strict_error (test_pipeline.PipelineTests.test_invalid_trace_flagged_and_strict_error) ... decode: {"built_events": 1, "hits": 1, "trace_samples": 40, "optional_words": 0, "ring_types": {"30": 1}, "reference_fields_traces_md5": "60f2cfcca20cd27cfa7e23646929eef9", "reference_times_md5": "8da40617f5a97fd26a71d6eab9f7a8cb", "seconds": 0.01137687498703599}
+build: 1/1 hits
+build: {"events": 1, "detector_hits": {"LS": 1, "SiF": 0, "SiB": 0, "IC": 0, "SiMon1": 0, "SiMon2": 0, "SiMon3": 0}, "max_multiplicities": {"LS": 1, "SiF": 0, "SiB": 0, "IC": 0, "SiMon1": 0, "SiMon2": 0, "SiMon3": 0}, "diagnostics": {"invalid_LS_integration_window": 1, "invalid_LS_channel_1": 1}, "event_multiplicities_md5": "78d58a032761f1b9767ce9a961560a55", "final_window_written": true, "final_window_hits": {"LS": 1, "SiF": 0, "SiB": 0, "IC": 0, "SiMon1": 0, "SiMon2": 0, "SiMon3": 0}, "seconds": 0.02422166697215289}
+ok
+test_optional_qdc_words_and_zero_length_trace (test_pipeline.PipelineTests.test_optional_qdc_words_and_zero_length_trace) ... decode: {"built_events": 1, "hits": 1, "trace_samples": 0, "optional_words": 8, "ring_types": {"30": 1}, "reference_fields_traces_md5": "bc06b17cac1e4c939360eaec7b6143df", "reference_times_md5": "8da40617f5a97fd26a71d6eab9f7a8cb", "seconds": 0.0049697079812176526}
+ok
+test_per_strip_threshold_and_calibration (test_pipeline.PipelineTests.test_per_strip_threshold_and_calibration) ... decode: {"built_events": 1, "hits": 1, "trace_samples": 0, "optional_words": 0, "ring_types": {"30": 1}, "reference_fields_traces_md5": "1bb2dfef19884889e665159d132d71bd", "reference_times_md5": "8da40617f5a97fd26a71d6eab9f7a8cb", "seconds": 0.01096358400536701}
+build: 1/1 hits
+build: {"events": 1, "detector_hits": {"LS": 0, "SiF": 1, "SiB": 0, "IC": 0, "SiMon1": 0, "SiMon2": 0, "SiMon3": 0}, "max_multiplicities": {"LS": 0, "SiF": 1, "SiB": 0, "IC": 0, "SiMon1": 0, "SiMon2": 0, "SiMon3": 0}, "diagnostics": {}, "event_multiplicities_md5": "24788146bda62b26e0a4bcbd593f1a7a", "final_window_written": true, "final_window_hits": {"LS": 0, "SiF": 1, "SiB": 0, "IC": 0, "SiMon1": 0, "SiMon2": 0, "SiMon3": 0}, "seconds": 0.026046540995594114}
+ok
+test_segment_boundary_and_chunk_invariance (test_pipeline.PipelineTests.test_segment_boundary_and_chunk_invariance) ... decode: {"built_events": 2, "hits": 2, "trace_samples": 80, "optional_words": 0, "ring_types": {"30": 2}, "reference_fields_traces_md5": "0a9655091fbd39c27aca93ed2ad3ecc5", "reference_times_md5": "6f4ff7b2003a01ccb364f6df6219dd7b", "seconds": 0.00813458301126957}
+build: 2/2 hits
+build: {"events": 1, "detector_hits": {"LS": 2, "SiF": 0, "SiB": 0, "IC": 0, "SiMon1": 0, "SiMon2": 0, "SiMon3": 0}, "max_multiplicities": {"LS": 2, "SiF": 0, "SiB": 0, "IC": 0, "SiMon1": 0, "SiMon2": 0, "SiMon3": 0}, "diagnostics": {}, "event_multiplicities_md5": "23383e87495494bcf81702328e723090", "final_window_written": true, "final_window_hits": {"LS": 2, "SiF": 0, "SiB": 0, "IC": 0, "SiMon1": 0, "SiMon2": 0, "SiMon3": 0}, "seconds": 0.00958095898386091}
+build: 2/2 hits
+build: {"events": 1, "detector_hits": {"LS": 2, "SiF": 0, "SiB": 0, "IC": 0, "SiMon1": 0, "SiMon2": 0, "SiMon3": 0}, "max_multiplicities": {"LS": 2, "SiF": 0, "SiB": 0, "IC": 0, "SiMon1": 0, "SiMon2": 0, "SiMon3": 0}, "diagnostics": {}, "event_multiplicities_md5": "23383e87495494bcf81702328e723090", "final_window_written": true, "final_window_hits": {"LS": 2, "SiF": 0, "SiB": 0, "IC": 0, "SiMon1": 0, "SiMon2": 0, "SiMon3": 0}, "seconds": 0.002572458004578948}
+ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.459s
+
+OK

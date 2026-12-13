@@ -1,0 +1,1454 @@
+{
+  "h_m_SiMon1": {
+    "group": "SiMon",
+    "title": "Si monitor 1 multiplicity;Multiplicity;Counts",
+    "axes": [
+      [
+        20,
+        0.0,
+        20.0
+      ]
+    ]
+  },
+  "h_e_SiMon1": {
+    "group": "SiMon",
+    "title": "Si monitor 1 energy;energy (a.u.);Counts",
+    "axes": [
+      [
+        1000,
+        0.0,
+        10000.0
+      ]
+    ]
+  },
+  "h_m_SiMon2": {
+    "group": "SiMon",
+    "title": "Si monitor 2 multiplicity;Multiplicity;Counts",
+    "axes": [
+      [
+        20,
+        0.0,
+        20.0
+      ]
+    ]
+  },
+  "h_e_SiMon2": {
+    "group": "SiMon",
+    "title": "Si monitor 2 energy;energy (a.u.);Counts",
+    "axes": [
+      [
+        1000,
+        0.0,
+        10000.0
+      ]
+    ]
+  },
+  "h_m_SiF": {
+    "group": "Si",
+    "title": "Si front multiplicity;Multiplicity;Counts",
+    "axes": [
+      [
+        32,
+        0.0,
+        32.0
+      ]
+    ]
+  },
+  "h_e_SiF": {
+    "group": "Si",
+    "title": "Calibrated Si front;energy (MeV);Counts",
+    "axes": [
+      [
+        1500,
+        0.0,
+        150.0
+      ]
+    ]
+  },
+  "h_ep_SiF": {
+    "group": "Si",
+    "title": "Calibrated Si front energy vs strip number;energy (MeV);strip number",
+    "axes": [
+      [
+        1500,
+        0.0,
+        150.0
+      ],
+      [
+        32,
+        0.0,
+        32.0
+      ]
+    ]
+  },
+  "h_em_SiF": {
+    "group": "Si",
+    "title": "Calibrated Si front energy vs multiplicity;energy (MeV);Multiplicity",
+    "axes": [
+      [
+        1500,
+        0.0,
+        150.0
+      ],
+      [
+        30,
+        0.0,
+        30.0
+      ]
+    ]
+  },
+  "h_pm_SiF": {
+    "group": "Si",
+    "title": "Si front strip number vs multiplicity;strip number;Multiplicity",
+    "axes": [
+      [
+        32,
+        0.0,
+        32.0
+      ],
+      [
+        30,
+        0.0,
+        30.0
+      ]
+    ]
+  },
+  "h_m_SiB": {
+    "group": "Si",
+    "title": "Si back multiplicity;Multiplicity;Counts",
+    "axes": [
+      [
+        32,
+        0.0,
+        32.0
+      ]
+    ]
+  },
+  "h_e_SiB": {
+    "group": "Si",
+    "title": "Calibrated Si back;energy (MeV);Counts",
+    "axes": [
+      [
+        1500,
+        0.0,
+        150.0
+      ]
+    ]
+  },
+  "h_ep_SiB": {
+    "group": "Si",
+    "title": "Calibrated Si back energy vs strip number;energy (MeV);strip number",
+    "axes": [
+      [
+        1500,
+        0.0,
+        150.0
+      ],
+      [
+        32,
+        0.0,
+        32.0
+      ]
+    ]
+  },
+  "h_e_SiFBdiff": {
+    "group": "Si",
+    "title": "front back energy difference;energy_SiF - energy_SiB (MeV);Counts",
+    "axes": [
+      [
+        200,
+        -1000.0,
+        1000.0
+      ]
+    ]
+  },
+  "h_e_SiFB": {
+    "group": "Si",
+    "title": "Si front vs back energy;energy_SiF (MeV);energy_SiB (MeV)",
+    "axes": [
+      [
+        1500,
+        0.0,
+        150.0
+      ],
+      [
+        1500,
+        0.0,
+        150.0
+      ]
+    ]
+  },
+  "h_p_Si": {
+    "group": "Si",
+    "title": "Si hit position;front strip;back strip",
+    "axes": [
+      [
+        32,
+        0.0,
+        32.0
+      ],
+      [
+        32,
+        0.0,
+        32.0
+      ]
+    ]
+  },
+  "h_m_IC_dE": {
+    "group": "IC",
+    "title": "IC_dE multiplicity;Multiplicity;Counts",
+    "axes": [
+      [
+        20,
+        0.0,
+        20.0
+      ]
+    ]
+  },
+  "h_e_IC_dE": {
+    "group": "IC",
+    "title": "calibrated IC dE;energy_IC (MeV);Counts",
+    "axes": [
+      [
+        1500,
+        0.0,
+        150.0
+      ]
+    ]
+  },
+  "h_m_LS": {
+    "group": "LS",
+    "title": "LS collective multiplicity;Multiplicity;Counts",
+    "axes": [
+      [
+        20,
+        0.0,
+        20.0
+      ]
+    ]
+  },
+  "h_m_LS_test": {
+    "group": "LS",
+    "title": "LS collective multiplicity gated on neutrons;Multiplicity;Counts",
+    "axes": [
+      [
+        5,
+        0.0,
+        5.0
+      ]
+    ]
+  },
+  "h_ec_LS": {
+    "group": "LS",
+    "title": "energy LS vs detector number;detector number; energy (a.u.)",
+    "axes": [
+      [
+        9,
+        0.0,
+        9.0
+      ],
+      [
+        10000,
+        0.0,
+        200000.0
+      ]
+    ]
+  },
+  "h_mc_LS": {
+    "group": "LS",
+    "title": "LS multiplicity vs detector number;detector number;Multiplicity",
+    "axes": [
+      [
+        9,
+        0.0,
+        9.0
+      ],
+      [
+        20,
+        0.0,
+        20.0
+      ]
+    ]
+  },
+  "h_psd_LS_all": {
+    "group": "LS",
+    "title": "PSD all 9 LS;energy (a.u.);psd parameter",
+    "axes": [
+      [
+        2000,
+        0.0,
+        200000.0
+      ],
+      [
+        1000,
+        -1.0,
+        1.0
+      ]
+    ]
+  },
+  "h_pid": {
+    "group": "IC_Si",
+    "title": "IC_dE vs Si;energy_SiF (MeV); energy_IC (MeV)",
+    "axes": [
+      [
+        1500,
+        50.0,
+        200.0
+      ],
+      [
+        1500,
+        0.0,
+        150.0
+      ]
+    ]
+  },
+  "h_pid_pos_Si": {
+    "group": "IC_Si",
+    "title": "IC_dE vs Si gates on Si position;energy_SiF (MeV); energy_IC (MeV)",
+    "axes": [
+      [
+        1500,
+        50.0,
+        200.0
+      ],
+      [
+        1500,
+        0.0,
+        150.0
+      ]
+    ]
+  },
+  "h_e_SiF_IC": {
+    "group": "IC_Si",
+    "title": "Si energy with dE>0;energy_SiF (MeV);Counts",
+    "axes": [
+      [
+        1500,
+        0.0,
+        150.0
+      ]
+    ]
+  },
+  "h_IC_dE_SiF": {
+    "group": "IC_Si",
+    "title": "IC energy with SiF>0;energy_IC (MeV); Counts",
+    "axes": [
+      [
+        1500,
+        0.0,
+        150.0
+      ]
+    ]
+  },
+  "h_p_IC": {
+    "group": "IC_Si",
+    "title": "Ic energy vs FP Si hit pattern;energy_IC (MeV); SiF strip number",
+    "axes": [
+      [
+        1500,
+        0.0,
+        150.0
+      ],
+      [
+        32,
+        0.0,
+        32.0
+      ]
+    ]
+  },
+  "h_pid_sumSiF": {
+    "group": "IC_Si",
+    "title": "IC_dE vs Si summed adjacent strips for 45<energy_SiF<200 MeV;energy_SiF (MeV); energy_IC (MeV)",
+    "axes": [
+      [
+        3500,
+        50.0,
+        400.0
+      ],
+      [
+        1500,
+        0.0,
+        150.0
+      ]
+    ]
+  },
+  "h_et_LS_Si": {
+    "group": "LS_Si",
+    "title": "Time difference between LS and Si vs Si energy;t_SiF - t_LS (ns); energy_SiF (MeV)",
+    "axes": [
+      [
+        2000,
+        -10000.0,
+        10000.0
+      ],
+      [
+        1500,
+        0.0,
+        150.0
+      ]
+    ]
+  },
+  "h_et_LS_SiF_n": {
+    "group": "LS_Si",
+    "title": "Time difference between LS and Si vs Si energy gated on neutrons;t_SiF - t_LS (ns); energy_SiF (MeV)",
+    "axes": [
+      [
+        2000,
+        -10000.0,
+        10000.0
+      ],
+      [
+        1500,
+        0.0,
+        150.0
+      ]
+    ]
+  },
+  "h_ec_LS_SiF_n": {
+    "group": "LS_Si",
+    "title": "Si strip vs Si energy gated in LS neutrons;energy_SiF (MeV);Si front strip number",
+    "axes": [
+      [
+        1500,
+        0.0,
+        150.0
+      ],
+      [
+        32,
+        0.0,
+        32.0
+      ]
+    ]
+  },
+  "h_p_Si_n": {
+    "group": "LS_Si",
+    "title": "Si hit position gated in LS neutrons;front strip;back strip",
+    "axes": [
+      [
+        32,
+        0.0,
+        32.0
+      ],
+      [
+        32,
+        0.0,
+        32.0
+      ]
+    ]
+  },
+  "h_ec_LS_SiF_n_tof": {
+    "group": "LS_Si",
+    "title": "Si strip vs Si energy gated in Si-LS time diff;energy_SiF (MeV);Si front strip number",
+    "axes": [
+      [
+        1500,
+        0.0,
+        150.0
+      ],
+      [
+        32,
+        0.0,
+        32.0
+      ]
+    ]
+  },
+  "h_p_Si_n_tof": {
+    "group": "LS_Si",
+    "title": "Si hit position gated in LS neutrons and LS-Si ToF;front strip;back strip",
+    "axes": [
+      [
+        32,
+        0.0,
+        32.0
+      ],
+      [
+        32,
+        0.0,
+        32.0
+      ]
+    ]
+  },
+  "h_et_LS_IC": {
+    "group": "LS_IC",
+    "title": "Time difference between LS and IC vs IC energy;t_IC - t_LS (ns);energy_SiF (MeV)",
+    "axes": [
+      [
+        2000,
+        -10000.0,
+        10000.0
+      ],
+      [
+        1500,
+        0.0,
+        150.0
+      ]
+    ]
+  },
+  "h_et_LS_IC_n": {
+    "group": "LS_IC",
+    "title": "Time difference between LS and IC vs IC energy gated on neutrons;t_IC - t_LS (ns);energy_IC (MeV)",
+    "axes": [
+      [
+        2000,
+        -10000.0,
+        10000.0
+      ],
+      [
+        1500,
+        0.0,
+        150.0
+      ]
+    ]
+  },
+  "h_pid_LS": {
+    "group": "LS_IC_Si",
+    "title": "IC_dE vs Si gated on LS;energy_SiF (MeV);energy_IC (MeV)",
+    "axes": [
+      [
+        1500,
+        50.0,
+        200.0
+      ],
+      [
+        1500,
+        0.0,
+        150.0
+      ]
+    ]
+  },
+  "h_pid_n": {
+    "group": "LS_IC_Si",
+    "title": "IC_dE vs Si gated on neutrons;energy_SiF (MeV);energy_IC (MeV)",
+    "axes": [
+      [
+        1500,
+        50.0,
+        200.0
+      ],
+      [
+        1500,
+        0.0,
+        150.0
+      ]
+    ]
+  },
+  "h_pid_n_tof": {
+    "group": "LS_IC_Si",
+    "title": "IC_dE vs Si gated on neutrons and LS-Si ToF;energy_SiF (MeV);energy_IC (MeV)",
+    "axes": [
+      [
+        1500,
+        50.0,
+        200.0
+      ],
+      [
+        1500,
+        0.0,
+        150.0
+      ]
+    ]
+  },
+  "h_pid_n_tof_e": {
+    "group": "LS_IC_Si",
+    "title": "IC_dE vs Si gated on neutrons and LS-Si ToF and PID energy;energy_SiF (MeV);energy_IC (MeV)",
+    "axes": [
+      [
+        1500,
+        50.0,
+        200.0
+      ],
+      [
+        1500,
+        0.0,
+        150.0
+      ]
+    ]
+  },
+  "h_pid_n_tof_m1": {
+    "group": "LS_IC_Si",
+    "title": "IC_dE vs Si gated on neutrons and LS-Si ToF and multiplicity 1;energy_SiF (MeV);energy_IC (MeV)",
+    "axes": [
+      [
+        1500,
+        50.0,
+        200.0
+      ],
+      [
+        1500,
+        0.0,
+        150.0
+      ]
+    ]
+  },
+  "h_et_LS_SiF_n_IC": {
+    "group": "LS_IC_Si",
+    "title": "Time difference between LS and Si vs Si energy gated on neutrons and dE>0;t_SiF - t_LS (ns); energy_SiF (MeV)",
+    "axes": [
+      [
+        2000,
+        -10000.0,
+        10000.0
+      ],
+      [
+        1500,
+        0.0,
+        150.0
+      ]
+    ]
+  },
+  "h_tp_SiF_n": {
+    "group": "LS_IC_Si",
+    "title": "Time difference between LS and Si vs strip number gated on neutrons;energy_SiF (MeV);strip number",
+    "axes": [
+      [
+        2000,
+        -10000.0,
+        10000.0
+      ],
+      [
+        32,
+        0.0,
+        32.0
+      ]
+    ]
+  },
+  "h_psd_LS_SiF_n_tof_all": {
+    "group": "LS_IC_Si",
+    "title": "PSD vs energy;pulse height (a.u.);psd parameter",
+    "axes": [
+      [
+        2000,
+        0.0,
+        200000.0
+      ],
+      [
+        1000,
+        -1.0,
+        1.0
+      ]
+    ]
+  },
+  "h_p_IC_n_tof": {
+    "group": "LS_IC_Si",
+    "title": "IC energy vs SiF strip number gated on neutrons;energy_IC (MeV);SiF strip number",
+    "axes": [
+      [
+        1500,
+        0.0,
+        150.0
+      ],
+      [
+        32,
+        0.0,
+        32.0
+      ]
+    ]
+  },
+  "h_ep_SiF_n": {
+    "group": "LS_IC_Si",
+    "title": "Calibrated Si front energy vs strip number gated on neutrons;energy_SiF (MeV);strip number",
+    "axes": [
+      [
+        1500,
+        0.0,
+        150.0
+      ],
+      [
+        32,
+        0.0,
+        32.0
+      ]
+    ]
+  },
+  "h_ep_SiF_n_tof": {
+    "group": "LS_IC_Si",
+    "title": "Calibrated Si front energy vs strip number gated on neutrons and tof;energy_SiF (MeV);strip number",
+    "axes": [
+      [
+        1500,
+        0.0,
+        150.0
+      ],
+      [
+        32,
+        0.0,
+        32.0
+      ]
+    ]
+  },
+  "h_p_Si_IC_n": {
+    "group": "LS_IC_Si",
+    "title": "Si hit position gated on neutrons and IC;front strip;back strip",
+    "axes": [
+      [
+        32,
+        0.0,
+        32.0
+      ],
+      [
+        32,
+        0.0,
+        32.0
+      ]
+    ]
+  },
+  "h_p_Si_IC_n_tof": {
+    "group": "LS_IC_Si",
+    "title": "Si hit position gated on neutrons and LS-Si ToF;front strip;back strip",
+    "axes": [
+      [
+        32,
+        0.0,
+        32.0
+      ],
+      [
+        32,
+        0.0,
+        32.0
+      ]
+    ]
+  },
+  "h_m_IC_dE_n": {
+    "group": "IC",
+    "title": "IC_dE multiplicity gated on neutrons;Multiplicity;Counts",
+    "axes": [
+      [
+        20,
+        0.0,
+        20.0
+      ]
+    ]
+  },
+  "h_m_SiF_n": {
+    "group": "LS_IC_Si",
+    "title": "Si front multiplicity gated on neutrons; Multiplicity; Counts",
+    "axes": [
+      [
+        5,
+        0.0,
+        5.0
+      ]
+    ]
+  },
+  "h_m_SiF_n_tof": {
+    "group": "LS_IC_Si",
+    "title": "Si front multiplicity gated on neutrons and tof; Multiplicity; Counts",
+    "axes": [
+      [
+        5,
+        0.0,
+        5.0
+      ]
+    ]
+  },
+  "h_m_LS_n": {
+    "group": "LS_IC_Si",
+    "title": "LS collective multiplicity gated on neutrons;Multiplicity;Counts",
+    "axes": [
+      [
+        5,
+        0.0,
+        5.0
+      ]
+    ]
+  },
+  "h_m_LS_n_tof": {
+    "group": "LS_IC_Si",
+    "title": "LS collective multiplicity gated on neutrons and tof;Multiplicity;Counts",
+    "axes": [
+      [
+        5,
+        0.0,
+        5.0
+      ]
+    ]
+  },
+  "h_em_SiF_n": {
+    "group": "LS_IC_Si",
+    "title": "Calibrated Si front energy vs multiplicity gated on neutrons;energy (MeV);Multiplicity",
+    "axes": [
+      [
+        1500,
+        0.0,
+        150.0
+      ],
+      [
+        5,
+        0.0,
+        5.0
+      ]
+    ]
+  },
+  "h_pm_SiF_n": {
+    "group": "LS_IC_Si",
+    "title": "Si front strip number vs multiplicity gated on neutrons;strip number;Multiplicity",
+    "axes": [
+      [
+        32,
+        0.0,
+        32.0
+      ],
+      [
+        5,
+        0.0,
+        5.0
+      ]
+    ]
+  },
+  "h_pm_LS_n_tof": {
+    "group": "LS_IC_Si",
+    "title": "LS detector vs multiplicity gated on neutrons and LS-Si ToF;LS detector;Multiplicity",
+    "axes": [
+      [
+        4,
+        0.0,
+        4.0
+      ],
+      [
+        5,
+        0.0,
+        5.0
+      ]
+    ]
+  },
+  "h_psd_LS0": {
+    "group": "LS",
+    "title": "PSD vs energy;energy (a.u.);psd parameter",
+    "axes": [
+      [
+        2000,
+        0,
+        200000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_ph_psd_LS0": {
+    "group": "LS",
+    "title": "PSD vs pulse height;pulse height;psd parameter",
+    "axes": [
+      [
+        1000,
+        0,
+        60000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_psd_LS0_SiF": {
+    "group": "LS_Si",
+    "title": "PSD vs energy gated on LS-Si tof spectra;energy (a.u.);psd parameter",
+    "axes": [
+      [
+        2000,
+        0,
+        200000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_ph_psd_LS0_SiF": {
+    "group": "LS_Si",
+    "title": "PSD vs pulse height gated on LS-Si tof spectra;pulse height;psd parameter",
+    "axes": [
+      [
+        1000,
+        0,
+        60000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_psd_LS1": {
+    "group": "LS",
+    "title": "PSD vs energy;energy (a.u.);psd parameter",
+    "axes": [
+      [
+        2000,
+        0,
+        200000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_ph_psd_LS1": {
+    "group": "LS",
+    "title": "PSD vs pulse height;pulse height;psd parameter",
+    "axes": [
+      [
+        1000,
+        0,
+        60000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_psd_LS1_SiF": {
+    "group": "LS_Si",
+    "title": "PSD vs energy gated on LS-Si tof spectra;energy (a.u.);psd parameter",
+    "axes": [
+      [
+        2000,
+        0,
+        200000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_ph_psd_LS1_SiF": {
+    "group": "LS_Si",
+    "title": "PSD vs pulse height gated on LS-Si tof spectra;pulse height;psd parameter",
+    "axes": [
+      [
+        1000,
+        0,
+        60000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_psd_LS2": {
+    "group": "LS",
+    "title": "PSD vs energy;energy (a.u.);psd parameter",
+    "axes": [
+      [
+        2000,
+        0,
+        200000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_ph_psd_LS2": {
+    "group": "LS",
+    "title": "PSD vs pulse height;pulse height;psd parameter",
+    "axes": [
+      [
+        1000,
+        0,
+        60000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_psd_LS2_SiF": {
+    "group": "LS_Si",
+    "title": "PSD vs energy gated on LS-Si tof spectra;energy (a.u.);psd parameter",
+    "axes": [
+      [
+        2000,
+        0,
+        200000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_ph_psd_LS2_SiF": {
+    "group": "LS_Si",
+    "title": "PSD vs pulse height gated on LS-Si tof spectra;pulse height;psd parameter",
+    "axes": [
+      [
+        1000,
+        0,
+        60000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_psd_LS3": {
+    "group": "LS",
+    "title": "PSD vs energy;energy (a.u.);psd parameter",
+    "axes": [
+      [
+        2000,
+        0,
+        200000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_ph_psd_LS3": {
+    "group": "LS",
+    "title": "PSD vs pulse height;pulse height;psd parameter",
+    "axes": [
+      [
+        1000,
+        0,
+        60000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_psd_LS3_SiF": {
+    "group": "LS_Si",
+    "title": "PSD vs energy gated on LS-Si tof spectra;energy (a.u.);psd parameter",
+    "axes": [
+      [
+        2000,
+        0,
+        200000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_ph_psd_LS3_SiF": {
+    "group": "LS_Si",
+    "title": "PSD vs pulse height gated on LS-Si tof spectra;pulse height;psd parameter",
+    "axes": [
+      [
+        1000,
+        0,
+        60000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_psd_LS4": {
+    "group": "LS",
+    "title": "PSD vs energy;energy (a.u.);psd parameter",
+    "axes": [
+      [
+        2000,
+        0,
+        200000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_ph_psd_LS4": {
+    "group": "LS",
+    "title": "PSD vs pulse height;pulse height;psd parameter",
+    "axes": [
+      [
+        1000,
+        0,
+        60000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_psd_LS4_SiF": {
+    "group": "LS_Si",
+    "title": "PSD vs energy gated on LS-Si tof spectra;energy (a.u.);psd parameter",
+    "axes": [
+      [
+        2000,
+        0,
+        200000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_ph_psd_LS4_SiF": {
+    "group": "LS_Si",
+    "title": "PSD vs pulse height gated on LS-Si tof spectra;pulse height;psd parameter",
+    "axes": [
+      [
+        1000,
+        0,
+        60000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_psd_LS5": {
+    "group": "LS",
+    "title": "PSD vs energy;energy (a.u.);psd parameter",
+    "axes": [
+      [
+        2000,
+        0,
+        200000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_ph_psd_LS5": {
+    "group": "LS",
+    "title": "PSD vs pulse height;pulse height;psd parameter",
+    "axes": [
+      [
+        1000,
+        0,
+        60000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_psd_LS5_SiF": {
+    "group": "LS_Si",
+    "title": "PSD vs energy gated on LS-Si tof spectra;energy (a.u.);psd parameter",
+    "axes": [
+      [
+        2000,
+        0,
+        200000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_ph_psd_LS5_SiF": {
+    "group": "LS_Si",
+    "title": "PSD vs pulse height gated on LS-Si tof spectra;pulse height;psd parameter",
+    "axes": [
+      [
+        1000,
+        0,
+        60000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_psd_LS6": {
+    "group": "LS",
+    "title": "PSD vs energy;energy (a.u.);psd parameter",
+    "axes": [
+      [
+        2000,
+        0,
+        200000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_ph_psd_LS6": {
+    "group": "LS",
+    "title": "PSD vs pulse height;pulse height;psd parameter",
+    "axes": [
+      [
+        1000,
+        0,
+        60000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_psd_LS6_SiF": {
+    "group": "LS_Si",
+    "title": "PSD vs energy gated on LS-Si tof spectra;energy (a.u.);psd parameter",
+    "axes": [
+      [
+        2000,
+        0,
+        200000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_ph_psd_LS6_SiF": {
+    "group": "LS_Si",
+    "title": "PSD vs pulse height gated on LS-Si tof spectra;pulse height;psd parameter",
+    "axes": [
+      [
+        1000,
+        0,
+        60000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_psd_LS7": {
+    "group": "LS",
+    "title": "PSD vs energy;energy (a.u.);psd parameter",
+    "axes": [
+      [
+        2000,
+        0,
+        200000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_ph_psd_LS7": {
+    "group": "LS",
+    "title": "PSD vs pulse height;pulse height;psd parameter",
+    "axes": [
+      [
+        1000,
+        0,
+        60000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_psd_LS7_SiF": {
+    "group": "LS_Si",
+    "title": "PSD vs energy gated on LS-Si tof spectra;energy (a.u.);psd parameter",
+    "axes": [
+      [
+        2000,
+        0,
+        200000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_ph_psd_LS7_SiF": {
+    "group": "LS_Si",
+    "title": "PSD vs pulse height gated on LS-Si tof spectra;pulse height;psd parameter",
+    "axes": [
+      [
+        1000,
+        0,
+        60000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_psd_LS8": {
+    "group": "LS",
+    "title": "PSD vs energy;energy (a.u.);psd parameter",
+    "axes": [
+      [
+        2000,
+        0,
+        200000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_ph_psd_LS8": {
+    "group": "LS",
+    "title": "PSD vs pulse height;pulse height;psd parameter",
+    "axes": [
+      [
+        1000,
+        0,
+        60000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_psd_LS8_SiF": {
+    "group": "LS_Si",
+    "title": "PSD vs energy gated on LS-Si tof spectra;energy (a.u.);psd parameter",
+    "axes": [
+      [
+        2000,
+        0,
+        200000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_ph_psd_LS8_SiF": {
+    "group": "LS_Si",
+    "title": "PSD vs pulse height gated on LS-Si tof spectra;pulse height;psd parameter",
+    "axes": [
+      [
+        1000,
+        0,
+        60000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_psd_LS9": {
+    "group": "LS",
+    "title": "PSD vs energy;energy (a.u.);psd parameter",
+    "axes": [
+      [
+        2000,
+        0,
+        200000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_ph_psd_LS9": {
+    "group": "LS",
+    "title": "PSD vs pulse height;pulse height;psd parameter",
+    "axes": [
+      [
+        1000,
+        0,
+        60000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_psd_LS9_SiF": {
+    "group": "LS_Si",
+    "title": "PSD vs energy gated on LS-Si tof spectra;energy (a.u.);psd parameter",
+    "axes": [
+      [
+        2000,
+        0,
+        200000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  },
+  "h_ph_psd_LS9_SiF": {
+    "group": "LS_Si",
+    "title": "PSD vs pulse height gated on LS-Si tof spectra;pulse height;psd parameter",
+    "axes": [
+      [
+        1000,
+        0,
+        60000
+      ],
+      [
+        1000,
+        -1,
+        1
+      ]
+    ]
+  }
+}

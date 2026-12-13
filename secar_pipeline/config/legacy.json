@@ -1,0 +1,110 @@
+{
+  "window_ns": 10000,
+  "silicon_raw_upper": 63000,
+  "pulse_shape": {
+    "baseline_tail": 20,
+    "start_before_peak": 4,
+    "short_samples": 9,
+    "long_samples": 30
+  },
+  "ic_calibration": [
+    0.0114124,
+    -21.4197
+  ],
+  "monitor_calibration": {
+    "SiMon1": [
+      1,
+      0
+    ],
+    "SiMon2": [
+      1,
+      0
+    ],
+    "SiMon3": [
+      1,
+      0
+    ]
+  },
+  "mapping": {
+    "LS": [
+      0,
+      2
+    ],
+    "IC": [
+      1,
+      2,
+      10
+    ],
+    "SiMon1": [
+      0,
+      3,
+      10
+    ],
+    "SiMon2": [
+      0,
+      3,
+      11
+    ],
+    "SiMon3": [
+      -1,
+      -1,
+      -1
+    ],
+    "Pulser_JENSA": [
+      0,
+      3,
+      12
+    ],
+    "Pulser_FP": [
+      1,
+      2,
+      15
+    ],
+    "RFQ": [
+      0,
+      3,
+      13
+    ],
+    "EBIT": [
+      0,
+      3,
+      14
+    ],
+    "silicon_crate": 1,
+    "silicon_first_slot": 3,
+    "silicon_last_slot": 6
+  },
+  "tof_ns": [
+    0,
+    2000
+  ],
+  "front_energy_gate_MeV": [
+    0,
+    200
+  ],
+  "ic_energy_gate_MeV": [
+    0,
+    200
+  ],
+  "ls_long_threshold": 100,
+  "cuts": "neutron_cuts.json",
+  "histogram_definitions": "histograms.json",
+  "profile": "legacy",
+  "simap": "SiMap_legacy.txt",
+  "silicon_threshold_mode": "legacy_first",
+  "flush_final_window": false,
+  "ls_channels": [
+    0,
+    9
+  ],
+  "invalid_trace_policy": "flag",
+  "calibration_target_MeV": 112.6,
+  "units": {
+    "silicon_energy": "MeV",
+    "IC_energy": "MeV",
+    "monitor_energy": "a.u. with supplied unit gain",
+    "LS_energy": "ADC units",
+    "time": "ns",
+    "waveform_integrals": "ADC sample units"
+  }
+}

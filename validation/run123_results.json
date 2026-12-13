@@ -1,0 +1,809 @@
+{
+  "raw": {
+    "hits": 2646881,
+    "physics_events": 1437541,
+    "hit_fields_md5": "49413e41125ce5063f4d7ab9e5079abe",
+    "times_md5": "4051205f9bb629db94d58e17368b1c9b",
+    "traces_md5": "fb06baec7a75f8b3780a7fb1a36121e5",
+    "matches_reference": true
+  },
+  "sorted": {
+    "fields": {
+      "start_ns": {
+        "checked_values": 1425301,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "energy_Pulser_JENSA": {
+        "checked_values": 1425301,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "time_Pulser_JENSA": {
+        "checked_values": 1425301,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "energy_Pulser_FP": {
+        "checked_values": 1425301,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "time_Pulser_FP": {
+        "checked_values": 1425301,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "time_RFQ": {
+        "checked_values": 1425301,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "time_EBIT": {
+        "checked_values": 1425301,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "tmax": {
+        "checked_values": 1425301,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "mult_LS": {
+        "checked_values": 1425301,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "LS.channel": {
+        "checked_values": 777964,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "LS.energy_raw": {
+        "checked_values": 777964,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "LS.time_ns": {
+        "checked_values": 777964,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "LS.gate_short": {
+        "checked_values": 776958,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "LS.gate_long": {
+        "checked_values": 776958,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "LS.pulse_height": {
+        "checked_values": 776958,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "mult_SiF": {
+        "checked_values": 1425301,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "SiF.channel": {
+        "checked_values": 7906,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "SiF.energy_raw": {
+        "checked_values": 7906,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "SiF.energy": {
+        "checked_values": 7906,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "SiF.time_ns": {
+        "checked_values": 7906,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "mult_SiB": {
+        "checked_values": 1425301,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "SiB.channel": {
+        "checked_values": 8193,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "SiB.energy_raw": {
+        "checked_values": 8193,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "SiB.energy": {
+        "checked_values": 8193,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "SiB.time_ns": {
+        "checked_values": 8193,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "mult_IC": {
+        "checked_values": 1425301,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "IC.energy_raw": {
+        "checked_values": 34285,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "IC.energy": {
+        "checked_values": 34285,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "IC.time_ns": {
+        "checked_values": 34285,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "mult_SiMon1": {
+        "checked_values": 1425301,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "SiMon1.energy_raw": {
+        "checked_values": 130,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "SiMon1.energy": {
+        "checked_values": 130,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "SiMon1.time_ns": {
+        "checked_values": 130,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "mult_SiMon2": {
+        "checked_values": 1425301,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "SiMon2.energy_raw": {
+        "checked_values": 131,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "SiMon2.energy": {
+        "checked_values": 131,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "SiMon2.time_ns": {
+        "checked_values": 131,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "mult_SiMon3": {
+        "checked_values": 1425301,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "SiMon3.energy_raw": {
+        "checked_values": 0,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "SiMon3.energy": {
+        "checked_values": 0,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      },
+      "SiMon3.time_ns": {
+        "checked_values": 0,
+        "different_values": 0,
+        "max_abs_difference": 0.0
+      }
+    },
+    "flagged_LS_waveforms_excluded_from_PSD_comparison": 1006,
+    "all_checked_values_exact": true
+  },
+  "histograms": {
+    "checked": 97,
+    "exact": 85,
+    "histograms": [
+      {
+        "name": "h_e_IC_dE",
+        "different_bins": 0,
+        "new_entries": 17670,
+        "reference_entries": 17670.0
+      },
+      {
+        "name": "h_m_IC_dE",
+        "different_bins": 0,
+        "new_entries": 1425301,
+        "reference_entries": 1425301.0
+      },
+      {
+        "name": "h_m_IC_dE_n",
+        "different_bins": 0,
+        "new_entries": 2,
+        "reference_entries": 2.0
+      },
+      {
+        "name": "h_IC_dE_SiF",
+        "different_bins": 0,
+        "new_entries": 8755,
+        "reference_entries": 8755.0
+      },
+      {
+        "name": "h_e_SiF_IC",
+        "different_bins": 0,
+        "new_entries": 8755,
+        "reference_entries": 8755.0
+      },
+      {
+        "name": "h_p_IC",
+        "different_bins": 0,
+        "new_entries": 8755,
+        "reference_entries": 8755.0
+      },
+      {
+        "name": "h_pid",
+        "different_bins": 0,
+        "new_entries": 8755,
+        "reference_entries": 8755.0
+      },
+      {
+        "name": "h_pid_pos_Si",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_pid_sumSiF",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_ec_LS",
+        "different_bins": 377,
+        "new_entries": 776659,
+        "reference_entries": 777534.0
+      },
+      {
+        "name": "h_m_LS",
+        "different_bins": 0,
+        "new_entries": 1425301,
+        "reference_entries": 1425301.0
+      },
+      {
+        "name": "h_m_LS_test",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_mc_LS",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_ph_psd_LS0",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_ph_psd_LS1",
+        "different_bins": 0,
+        "new_entries": 56167,
+        "reference_entries": 56167.0
+      },
+      {
+        "name": "h_ph_psd_LS2",
+        "different_bins": 298,
+        "new_entries": 78905,
+        "reference_entries": 79387.0
+      },
+      {
+        "name": "h_ph_psd_LS3",
+        "different_bins": 0,
+        "new_entries": 54943,
+        "reference_entries": 54943.0
+      },
+      {
+        "name": "h_ph_psd_LS4",
+        "different_bins": 0,
+        "new_entries": 57080,
+        "reference_entries": 57080.0
+      },
+      {
+        "name": "h_ph_psd_LS5",
+        "different_bins": 3,
+        "new_entries": 54192,
+        "reference_entries": 54195.0
+      },
+      {
+        "name": "h_ph_psd_LS6",
+        "different_bins": 1,
+        "new_entries": 47215,
+        "reference_entries": 47216.0
+      },
+      {
+        "name": "h_ph_psd_LS7",
+        "different_bins": 7,
+        "new_entries": 33274,
+        "reference_entries": 33281.0
+      },
+      {
+        "name": "h_ph_psd_LS8",
+        "different_bins": 144,
+        "new_entries": 333429,
+        "reference_entries": 333811.0
+      },
+      {
+        "name": "h_ph_psd_LS9",
+        "different_bins": 0,
+        "new_entries": 61454,
+        "reference_entries": 61454.0
+      },
+      {
+        "name": "h_psd_LS0",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_psd_LS1",
+        "different_bins": 0,
+        "new_entries": 56167,
+        "reference_entries": 56167.0
+      },
+      {
+        "name": "h_psd_LS2",
+        "different_bins": 266,
+        "new_entries": 78905,
+        "reference_entries": 79387.0
+      },
+      {
+        "name": "h_psd_LS3",
+        "different_bins": 0,
+        "new_entries": 54943,
+        "reference_entries": 54943.0
+      },
+      {
+        "name": "h_psd_LS4",
+        "different_bins": 0,
+        "new_entries": 57080,
+        "reference_entries": 57080.0
+      },
+      {
+        "name": "h_psd_LS5",
+        "different_bins": 3,
+        "new_entries": 54192,
+        "reference_entries": 54195.0
+      },
+      {
+        "name": "h_psd_LS6",
+        "different_bins": 1,
+        "new_entries": 47215,
+        "reference_entries": 47216.0
+      },
+      {
+        "name": "h_psd_LS7",
+        "different_bins": 6,
+        "new_entries": 33274,
+        "reference_entries": 33281.0
+      },
+      {
+        "name": "h_psd_LS8",
+        "different_bins": 190,
+        "new_entries": 333429,
+        "reference_entries": 333811.0
+      },
+      {
+        "name": "h_psd_LS9",
+        "different_bins": 0,
+        "new_entries": 61454,
+        "reference_entries": 61454.0
+      },
+      {
+        "name": "h_psd_LS_all",
+        "different_bins": 444,
+        "new_entries": 776659,
+        "reference_entries": 777534.0
+      },
+      {
+        "name": "h_et_LS_IC",
+        "different_bins": 0,
+        "new_entries": 41,
+        "reference_entries": 41.0
+      },
+      {
+        "name": "h_et_LS_IC_n",
+        "different_bins": 0,
+        "new_entries": 2,
+        "reference_entries": 2.0
+      },
+      {
+        "name": "h_em_SiF_n",
+        "different_bins": 0,
+        "new_entries": 2,
+        "reference_entries": 2.0
+      },
+      {
+        "name": "h_ep_SiF_n",
+        "different_bins": 0,
+        "new_entries": 2,
+        "reference_entries": 2.0
+      },
+      {
+        "name": "h_ep_SiF_n_tof",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_et_LS_SiF_n_IC",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_m_LS_n",
+        "different_bins": 0,
+        "new_entries": 2,
+        "reference_entries": 2.0
+      },
+      {
+        "name": "h_m_LS_n_tof",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_m_SiF_n",
+        "different_bins": 0,
+        "new_entries": 2,
+        "reference_entries": 2.0
+      },
+      {
+        "name": "h_m_SiF_n_tof",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_p_IC_n_tof",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_p_Si_IC_n",
+        "different_bins": 0,
+        "new_entries": 2,
+        "reference_entries": 2.0
+      },
+      {
+        "name": "h_p_Si_IC_n_tof",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_pid_LS",
+        "different_bins": 0,
+        "new_entries": 41,
+        "reference_entries": 41.0
+      },
+      {
+        "name": "h_pid_n",
+        "different_bins": 0,
+        "new_entries": 2,
+        "reference_entries": 2.0
+      },
+      {
+        "name": "h_pid_n_tof",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_pid_n_tof_e",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_pid_n_tof_m1",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_pm_LS_n_tof",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_pm_SiF_n",
+        "different_bins": 0,
+        "new_entries": 2,
+        "reference_entries": 2.0
+      },
+      {
+        "name": "h_psd_LS_SiF_n_tof_all",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_tp_SiF_n",
+        "different_bins": 0,
+        "new_entries": 2,
+        "reference_entries": 2.0
+      },
+      {
+        "name": "h_ec_LS_SiF_n",
+        "different_bins": 0,
+        "new_entries": 2,
+        "reference_entries": 2.0
+      },
+      {
+        "name": "h_ec_LS_SiF_n_tof",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_et_LS_Si",
+        "different_bins": 0,
+        "new_entries": 36,
+        "reference_entries": 36.0
+      },
+      {
+        "name": "h_et_LS_SiF_n",
+        "different_bins": 0,
+        "new_entries": 2,
+        "reference_entries": 2.0
+      },
+      {
+        "name": "h_p_Si_n",
+        "different_bins": 0,
+        "new_entries": 2,
+        "reference_entries": 2.0
+      },
+      {
+        "name": "h_p_Si_n_tof",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_ph_psd_LS0_SiF",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_ph_psd_LS1_SiF",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_ph_psd_LS2_SiF",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_ph_psd_LS3_SiF",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_ph_psd_LS4_SiF",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_ph_psd_LS5_SiF",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_ph_psd_LS6_SiF",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_ph_psd_LS7_SiF",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_ph_psd_LS8_SiF",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_ph_psd_LS9_SiF",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_psd_LS0_SiF",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_psd_LS1_SiF",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_psd_LS2_SiF",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_psd_LS3_SiF",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_psd_LS4_SiF",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_psd_LS5_SiF",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_psd_LS6_SiF",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_psd_LS7_SiF",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_psd_LS8_SiF",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_psd_LS9_SiF",
+        "different_bins": 0,
+        "new_entries": 0,
+        "reference_entries": 0.0
+      },
+      {
+        "name": "h_e_SiB",
+        "different_bins": 0,
+        "new_entries": 8193,
+        "reference_entries": 8193.0
+      },
+      {
+        "name": "h_e_SiF",
+        "different_bins": 0,
+        "new_entries": 7906,
+        "reference_entries": 7906.0
+      },
+      {
+        "name": "h_e_SiFB",
+        "different_bins": 0,
+        "new_entries": 8228,
+        "reference_entries": 8228.0
+      },
+      {
+        "name": "h_e_SiFBdiff",
+        "different_bins": 0,
+        "new_entries": 8228,
+        "reference_entries": 8228.0
+      },
+      {
+        "name": "h_em_SiF",
+        "different_bins": 0,
+        "new_entries": 7906,
+        "reference_entries": 7906.0
+      },
+      {
+        "name": "h_ep_SiB",
+        "different_bins": 0,
+        "new_entries": 8193,
+        "reference_entries": 8193.0
+      },
+      {
+        "name": "h_ep_SiF",
+        "different_bins": 0,
+        "new_entries": 7906,
+        "reference_entries": 7906.0
+      },
+      {
+        "name": "h_m_SiB",
+        "different_bins": 0,
+        "new_entries": 1425301,
+        "reference_entries": 1425301.0
+      },
+      {
+        "name": "h_m_SiF",
+        "different_bins": 0,
+        "new_entries": 1425301,
+        "reference_entries": 1425301.0
+      },
+      {
+        "name": "h_p_Si",
+        "different_bins": 0,
+        "new_entries": 8228,
+        "reference_entries": 8228.0
+      },
+      {
+        "name": "h_pm_SiF",
+        "different_bins": 0,
+        "new_entries": 7906,
+        "reference_entries": 7906.0
+      },
+      {
+        "name": "h_e_SiMon1",
+        "different_bins": 0,
+        "new_entries": 130,
+        "reference_entries": 130.0
+      },
+      {
+        "name": "h_e_SiMon2",
+        "different_bins": 0,
+        "new_entries": 131,
+        "reference_entries": 131.0
+      },
+      {
+        "name": "h_m_SiMon1",
+        "different_bins": 0,
+        "new_entries": 1425301,
+        "reference_entries": 1425301.0
+      },
+      {
+        "name": "h_m_SiMon2",
+        "different_bins": 0,
+        "new_entries": 1425301,
+        "reference_entries": 1425301.0
+      }
+    ]
+  }
+}
