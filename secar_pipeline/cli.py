@@ -20,6 +20,11 @@ def main(argv=None):
         if name=='run':q.add_argument('--run-number',type=int,required=True)
     q=sub.add_parser('inspect');q.add_argument('file')
     q=sub.add_parser('plot');q.add_argument('file');q.add_argument('--histogram',default='Si/h_ep_SiF');q.add_argument('--output',required=True)
+    q=sub.add_parser('merge',help='add histogram files of several runs bin by bin (including under/overflow)')
+    q.add_argument('--input',required=True,nargs='+',help='two or more .hist.h5 files')
+    q.add_argument('--output',required=True)
+    q.add_argument('--allow-different-config',action='store_true',help='add inputs made with different configurations (recorded in the output)')
+    q.add_argument('--overwrite',action='store_true')
     q=sub.add_parser('export-root',help='optional Uproot export; no ROOT installation needed');q.add_argument('file');q.add_argument('--output',required=True)
     args=p.parse_args(argv)
     try:
@@ -31,6 +36,9 @@ def main(argv=None):
         if args.command=='plot':
             from .view import plot
             plot(args.file,args.histogram,args.output);return 0
+        if args.command=='merge':
+            from .merge import merge
+            merge(args.input,args.output,args.allow_different_config,args.overwrite);return 0
         if args.command=='export-root':
             from .view import export_root
             export_root(args.file,args.output);return 0

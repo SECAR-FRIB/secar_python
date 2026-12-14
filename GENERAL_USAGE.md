@@ -311,6 +311,22 @@ with h5py.File('/path/to/results/histograms.h5', 'r') as f:
 
 For 2D histograms, the array axes are x,y. The first and last bin on each axis store underflow and overflow; `[1:-1, 1:-1]` selects only regular bins. For a 1D histogram, use `[1:-1]`.
 
+### Add histograms of several runs
+
+```bash
+python -m secar_pipeline merge \
+  --input results/run0154/run0154.hist.h5 results/run0155/run0155.hist.h5 \
+  --output results/sum_0154_0155.hist.h5
+```
+
+Counts are added bin by bin, including underflow and overflow, and entries are summed. The output is an ordinary
+histogram file: `plot`, `inspect` and `export-root` work on it, and it can itself be merged with further runs.
+The merge refuses inputs with different histogram names, shapes or bin edges, the same file listed twice, and the same
+run added twice through an already merged file (same histogram file or same sorted input). It also refuses inputs made
+with different configurations (SiMap, cuts, gates, event window, ...). `--allow-different-config` overrides this last
+check; the output is then marked `mixed_configuration` and each input's configuration is kept in `merged_inputs_json`.
+Only finished histograms are added: a new cut needs the per-run sorted files.
+
 ## 7. Optional ROOT-format export
 
 If you want to open the histograms with an existing ROOT-based viewer:

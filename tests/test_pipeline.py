@@ -103,4 +103,53 @@ class PipelineTests(unittest.TestCase):
             np.testing.assert_array_equal(a['sorted/LS/hits'][()],b['sorted/LS/hits'][()])
             self.assertEqual(int(a['sorted/events'][0]['LS_count']),2)
 
+    def test_merge_histograms_sums_bins_and_rejects_bad_inputs(self):
+        from secar_pipeline.cli import main
+        from secar_pipeline.merge import merge
+        config=self.config('corrected');hists=[]
+        for run,coarse in ((1,[10,1000,3000]),(2,[10,5000])):
+            evt=self.p/f'run{run}.evt';evt.write_bytes(b''.join(record(coarse=c) for c in coarse))
+            raw=self.p/f'run{run}.raw.h5';srt=self.p/f'run{run}.sorted.h5';hist=self.p/f'run{run}.hist.h5'
+            decode([evt],raw);build(raw,srt,config);histogram(srt,hist,config);hists.append(hist)
+        out=self.p/'sum.hist.h5'
+        self.assertEqual(main(['merge','--input',*map(str,hists),'--output',str(out)]),0)
+        with h5py.File(out) as m,h5py.File(hists[0]) as a,h5py.File(hists[1]) as b:
+            self.assertTrue(m.attrs['complete']);self.assertEqual(m.attrs['stage'],'histograms')
+            self.assertFalse(m.attrs['mixed_configuration'])
+            self.assertEqual(m.attrs['simap_sha256'],a.attrs['simap_sha256'])
+            self.assertEqual(len(json.loads(m.attrs['merged_inputs_json'])),2)
+            ev=[json.loads(f.attrs['summary_json'])['events'] for f in (a,b)];self.assertEqual(ev,[2,2])
+            self.assertEqual(json.loads(m.attrs['summary_json'])['events'],4)
+            names=[]
+            m['histograms'].visititems(lambda n,o:names.append(n) if isinstance(o,h5py.Group) and 'counts' in o else None)
+            self.assertEqual(len(names),97)
+            for n in names:
+                g=m['histograms/'+n]
+                np.testing.assert_array_equal(g['counts'][()],a['histograms/'+n]['counts'][()]+b['histograms/'+n]['counts'][()])
+                self.assertEqual(int(g.attrs['entries']),int(a['histograms/'+n].attrs['entries'])+int(b['histograms/'+n].attrs['entries']))
+                np.testing.assert_array_equal(g['edges_0'][()],a['histograms/'+n]['edges_0'][()])
+            self.assertEqual(int(m['histograms/LS/h_m_LS']['counts'][()].sum()),4)
+        # Same input twice, directly or through an already merged file: refused.
+        with self.assertRaises(ValueError):merge([hists[0],hists[0]],self.p/'dup.h5')
+        with self.assertRaises(ValueError):merge([out,hists[1]],self.p/'dup2.h5')
+        # Merged file is accepted as input when the runs are new: run1+run2 merged + run3.
+        evt=self.p/'run3.evt';evt.write_bytes(record(coarse=20))
+        decode([evt],self.p/'run3.raw.h5');build(self.p/'run3.raw.h5',self.p/'run3.sorted.h5',config)
+        histogram(self.p/'run3.sorted.h5',self.p/'run3.hist.h5',config)
+        self.assertEqual(merge([out,self.p/'run3.hist.h5'],self.p/'three.h5')['inputs'],3)
+        # Different gate values: refused unless explicitly allowed, and then recorded as mixed.
+        changed=json.loads((ROOT/'secar_pipeline/config/corrected.json').read_text());changed['tof_ns']=[0,500]
+        for key in ('simap','cuts','histogram_definitions'):changed[key]=config[key]
+        path=self.p/'changed.json';path.write_text(json.dumps(changed));other=load_config(path)
+        histogram(self.p/'run3.sorted.h5',self.p/'run3_tof.hist.h5',other)
+        with self.assertRaises(ValueError):merge([hists[0],self.p/'run3_tof.hist.h5'],self.p/'mixed.h5')
+        self.assertFalse((self.p/'mixed.h5').exists())
+        self.assertTrue(merge([hists[0],self.p/'run3_tof.hist.h5'],self.p/'mixed.h5',allow_different_config=True)['mixed_configuration'])
+        # Existing output protected; a histogram with different binning is refused.
+        with self.assertRaises(FileExistsError):merge(hists,out)
+        with h5py.File(self.p/'run3.hist.h5','r') as f,h5py.File(self.p/'rebinned.h5','w') as g:
+            for k,v in f.attrs.items():g.attrs[k]=v
+            f.copy('histograms',g);g['histograms/Si/h_e_SiF/edges_0'][0]=-1.0
+        with self.assertRaises(ValueError):merge([hists[0],self.p/'rebinned.h5'],self.p/'bad.h5')
+
 if __name__=='__main__':unittest.main()
